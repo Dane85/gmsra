@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'GMSRA_VERSION', '1.4.1' );
+define( 'GMSRA_VERSION', '1.4.2' );
 
 /**
  * Theme Setup
@@ -1435,3 +1435,17 @@ add_action( 'template_redirect', 'gmsra_redirect_author_archives', 1 ); // Befor
 
 
 
+
+/* ==========================================================================
+   Hardening and locale (v1.4.2, 2026-11-28)
+   ========================================================================== */
+
+// Don't print the exact WordPress version in the page head or feeds (security weekly H-20261125-03).
+remove_action( 'wp_head', 'wp_generator' );
+add_filter( 'the_generator', '__return_empty_string' );
+
+// The association is in Oshawa, so pages say Canadian English (QA weekly finding 9).
+function gmsra_language_attributes( $output ) {
+	return str_replace( 'lang="en-US"', 'lang="en-CA"', $output );
+}
+add_filter( 'language_attributes', 'gmsra_language_attributes' );
