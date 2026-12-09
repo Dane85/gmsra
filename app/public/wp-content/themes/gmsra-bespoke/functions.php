@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'GMSRA_VERSION', '1.4.2' );
+define( 'GMSRA_VERSION', '1.4.3' );
 
 /**
  * Theme Setup
@@ -358,7 +358,7 @@ function gmsra_build_and_send_application_emails( $post_id ) {
 			"Thank you for submitting your membership application for the General Motors Salaried Retirees Association (GMSRA)!\n\n" .
 			"To complete your membership registration, please submit your payment:\n" .
 			"1. By Interac e-Transfer to: bgboddy@yahoo.ca\n" .
-			"2. By Cheque mailed to: GMSRA, P.O. Box 2100, Oshawa, Ontario L1H 7V4\n" .
+			"2. By Cheque payable to GM Salaried Retirees Association, mailed to: GMSRA, P.O. Box 2100, Oshawa, Ontario L1H 7V4\n" .
 			"3. In Person: At our next monthly meeting (2nd Tuesday of each month at 1:00 PM, Sept–Dec and March–May; June features our Vic Pratt Golf Tournament; no meetings in Jan, Feb, July, or August) at Royal Canadian Legion, 471 Simcoe St South, Oshawa, ON L1H 4J7.\n\n" .
 			"We look forward to welcoming you!\n\n" .
 			"Warm regards,\n" .

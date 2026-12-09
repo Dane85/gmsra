@@ -160,7 +160,7 @@ get_header(); ?>
 					<div style="margin-bottom: 1.25rem;">
 						<h4 style="font-size: 1rem; color: var(--gmsra-blue); margin-bottom: 0.25rem;">2. Cheque by Mail</h4>
 						<p style="font-size: 0.92rem; color: var(--gmsra-text-muted);">
-							Make cheque payable to <strong>GMSRA</strong> and mail to:<br>
+							Make cheque payable to <strong>GM Salaried Retirees Association</strong> and mail to:<br>
 							<strong>GMSRA</strong><br>
 							P.O. Box 2100<br>
 							Oshawa, Ontario L1H 7V4
