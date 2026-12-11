@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'GMSRA_VERSION', '1.4.3' );
+define( 'GMSRA_VERSION', '1.4.4' );
 
 /**
  * Theme Setup
